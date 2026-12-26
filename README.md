@@ -9,8 +9,6 @@ PCSX2 on the televisions of The GAME 6. Walk up to a TV that is on, press **L3**
 
 [Описание на русском](README.ru.md)
 
-The console is not a TV channel. Nothing is added to the channel list, and when you switch it off, the TV goes on with the programme where it stopped.
-
 ## What you need
 
 - The GAME 6 **1.0.2.1** (PC). The mod checks this and does nothing in any other version.
