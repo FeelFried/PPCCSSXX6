@@ -28,8 +28,6 @@ The console is not a TV channel. Nothing is added to the channel list, and when 
 
 To remove the mod, delete `mods\PPCCSSXX6.dll`, `mods\PPCCSSXX6` and `scripts\ppccssxx6.luau`.
 
-Do not use it together with Raw-MP4 up to version 13, which contains the same console. PPCCSSXX6 stays off if it finds Raw-MP4.
-
 ## Controls
 
 | Buttons | What happens |
