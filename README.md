@@ -1,6 +1,11 @@
 # PPCCSSXX6
 
-PCSX2 on the televisions of GTA VI. Walk up to a TV that is on, press **L3**, and your PlayStation 2 games play on its screen, with their sound coming from the TV.
+<img width="2559" height="1438" alt="изображение" src="https://github.com/user-attachments/assets/6cd1f6e4-266c-43a3-b9d5-d99bbd971a51" />
+<img width="2559" height="1438" alt="изображение" src="https://github.com/user-attachments/assets/b8988427-279d-4bb6-839d-0a6b7def7260" />
+
+
+
+PCSX2 on the televisions of The GAME 6. Walk up to a TV that is on, press **L3**, and your PlayStation 2 games play on its screen, with their sound coming from the TV.
 
 [Описание на русском](README.ru.md)
 
@@ -8,7 +13,7 @@ The console is not a TV channel. Nothing is added to the channel list, and when 
 
 ## What you need
 
-- GTA VI **1.0.2.1** (PC). The mod checks this and does nothing in any other version.
+- The GAME 6 **1.0.2.1** (PC). The mod checks this and does nothing in any other version.
 - A runner that loads libraries from `bin\mods`. Tested with Anachronic 1.0.1-rc.1.
 - [VISE](https://github.com/letilav0/VISE) for the hint next to the TV's menu. Tested with 0.9.10. Without it the console works, but no hint is shown.
 - Windows 10 version 2004 or later.
@@ -71,6 +76,8 @@ This makes `PPCCSSXX6.dll`. MinHook is included; nothing else is needed.
 - [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu, BSD-2-Clause, see `minhook/LICENSE.txt`.
 - The hint is drawn with the UI kit of VISE.
 
-Author: Feel_Fried. License: [GPL-3.0-or-later](LICENSE).
+Author: Our Lord and Savior Claude AI. License: [GPL-3.0-or-later](LICENSE).
 
-This is an unofficial fan project. It is not affiliated with Rockstar Games, Take-Two, Sony or the PCSX2 team.
+This is an unofficial fan project. It is not affiliated with fuckstar Games, Take-cocks, Sony or the PCSX2 team.
+
+portwatch-verify-skqmwghta1cv
