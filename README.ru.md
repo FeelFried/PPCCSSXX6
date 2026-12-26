@@ -4,8 +4,6 @@ PCSX2 на телевизорах GTA VI. Подойди к включённом
 
 [Description in English](README.md)
 
-Приставка не телеканал: в список каналов ничего не добавляется. Когда её выключаешь, передача продолжается с того же места.
-
 ## Что нужно
 
 - GTA VI **1.0.2.1** (PC). Мод проверяет версию и в любой другой ничего не делает.
@@ -22,8 +20,6 @@ PCSX2 на телевизорах GTA VI. Подойди к включённом
 4. В PCSX2 выключи паузу при потере фокуса окном: пока ты играешь, впереди остаётся окно GTA.
 
 Чтобы удалить мод, сотри `mods\PPCCSSXX6.dll`, `mods\PPCCSSXX6` и `scripts\ppccssxx6.luau`.
-
-Не ставь его вместе с Raw-MP4 до версии 13 включительно: там та же приставка. Если PPCCSSXX6 находит Raw-MP4, он не включается.
 
 ## Управление
 
@@ -58,6 +54,6 @@ Linux и MinGW-w64 (Debian или Ubuntu: `apt install g++-mingw-w64-x86-64-posi
 - [MinHook](https://github.com/TsudaKageyu/minhook), автор Tsuda Kageyu, BSD-2-Clause.
 - Подсказка рисуется средствами VISE.
 
-Автор: Feel_Fried. Лицензия: [GPL-3.0-or-later](LICENSE).
+Автор: Наш бог и будущий повелитель Claude AI. Лицензия: [GPL-3.0-or-later](LICENSE).
 
 Это неофициальный фанатский проект. Он не связан с Rockstar Games, Take-Two, Sony и командой PCSX2.
